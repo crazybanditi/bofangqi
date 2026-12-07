@@ -1,0 +1,31 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 打包产物（巨大）
+/build/
+/dist/
+/uos_arm64/
+/MonitorPlayer.spec
+*.exe
+
+# 运行产生的数据
+/logs/
+/marks/
+/screenshots/
+/test_videos/
+*.log
+*.txt.tmp
+
+# 测试临时输出
+smoke_out.txt
+t1.txt
+
+# 本地配置与 IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
